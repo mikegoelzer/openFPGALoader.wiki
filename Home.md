@@ -1,1 +1,1 @@
-Welcome to the openFPGALoader wiki!
+See [Notes](./../Notes)
